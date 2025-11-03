@@ -1,0 +1,9 @@
+# Example override values for terraform.tfvars
+
+prenom = "principe"
+instance_type = "t3.small"
+# If you have a pre-created key pair to use, set it here, otherwise leave empty to use devops-<prenom>
+key_name = "devops-principe"
+# Optional: custom security group name
+security_group_name = "devops-principe-sg"
+aws_region = "us-east-1"
